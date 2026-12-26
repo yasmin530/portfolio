@@ -1,0 +1,24 @@
+.question {
+    background: white;
+    border: 1px solid #e7e2dc;
+    border-radius: 7px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.question label { font-weight: normal; }
+
+.question input {
+    display: inline-block;
+    width: auto;
+    margin: 0 8px 0 0;
+}
+
+.result {
+    margin-top: 22px;
+    padding: 18px;
+    background: #edf3ee;
+    border-radius: 7px;
+}
+
+.result:empty { display: none; }

@@ -1,0 +1,12 @@
+.doc {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    margin-top: 14px;
+    border: 1px solid #e7e2dc;
+    border-radius: 6px;
+    box-shadow: 0 4px 14px rgba(29, 41, 64, 0.12);
+    transition: transform 0.2s;
+}
+
+a:hover > .doc { transform: scale(1.02); }

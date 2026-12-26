@@ -1,0 +1,14 @@
+.tableau {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+
+.tableau th, .tableau td {
+    border: 1px solid #e7e2dc;
+    padding: 12px;
+    text-align: left;
+}
+
+.tableau th { background: #1d2940; color: white; }
