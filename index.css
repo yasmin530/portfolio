@@ -1,44 +1,46 @@
-.hero {
-    padding: 85px 9%;
-    display: grid;
-    grid-template-columns: 1.5fr 0.7fr;
-    gap: 45px;
-    align-items: center;
-    background: #f0eee9;
+.lead {
+    font-size: 19px;
+    color: #65718a;
 }
 
-.hero > div:first-child { max-width: 760px; }
+.hero {
+    background-color: #f0eee9;
+    padding: 40px 6%;
+    overflow: hidden;
+}
 
 .portrait {
-    height: 340px;
-    border-radius: 48% 48% 12px 12px;
-    background: #dce2eb;
-    box-shadow: 15px 15px #e4d9d0;
-    overflow: hidden;
+    float: left;
+    width: 250px;
+    margin-right: 35px;
+    margin-bottom: 15px;
 }
 
 .portrait img {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center 20%;
-    display: block;
+    border-radius: 12px;
+    box-shadow: 8px 8px 0px #e4d9d0;
 }
 
-.lead { font-size: 19px; color: #65718a; }
-
-.reseaux { display: flex; gap: 12px; margin-top: 18px; }
+.reseaux { margin-top: 25px; }
 
 .reseaux a {
     border: 1px solid #1d2940;
     border-radius: 20px;
-    padding: 6px 16px;
+    padding: 4px 14px;
+    margin-right: 10px;
     font-size: 14px;
 }
 
-.reseaux a:hover { background: #1d2940; color: white; }
+.reseaux a:hover {
+    background-color: #1d2940;
+    color: white;
+}
 
-@media (max-width: 800px) {
-    .hero { grid-template-columns: 1fr; padding: 50px 7%; }
-    .portrait { height: 260px; max-width: 260px; }
+@media only screen and (max-width: 600px) {
+    .portrait {
+        float: none;
+        width: 200px;
+        margin-right: 0;
+    }
 }

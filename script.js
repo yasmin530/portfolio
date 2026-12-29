@@ -1,8 +1,6 @@
 
-// Numéro de la bonne réponse pour chaque question (1, 2 ou 3)
 var bonnes = [2, 1, 3, 2, 3, 1, 3, 2, 2, 3];
 
-// Texte des bonnes réponses
 var textes = [
     "HyperText Markup Language",
     "CSS",

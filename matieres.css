@@ -1,16 +1,23 @@
 .tableau {
     width: 100%;
     border-collapse: collapse;
-    background: white;
-    margin-top: 20px;
+    background-color: white;
+    margin-top: 15px;
 }
 
-.tableau th, .tableau td {
+.tableau th,
+.tableau td {
     border: 1px solid #e7e2dc;
-    padding: 12px;
+    padding: 10px;
     text-align: left;
 }
 
-.tableau th { background: #1d2940; color: white; }
+.tableau th {
+    background-color: #1d2940;
+    color: white;
+}
 
-.lien { color: #ae7657; text-decoration: underline; }
+.lien {
+    color: #ae7657;
+    text-decoration: underline;
+}

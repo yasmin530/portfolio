@@ -1,5 +1,17 @@
 .contact {
-    padding: 12px 20px;
-    background: #f0eee9;
+    background-color: #f0eee9;
     border-radius: 8px;
+    padding: 10px 20px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    border: 1px solid #d7d0c9;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
 }
