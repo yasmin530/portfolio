@@ -1,0 +1,14 @@
+.doc {
+    width: 100%;
+    max-width: 420px;
+    margin-top: 12px;
+    border: 1px solid #e7e2dc;
+    box-shadow: 4px 4px 8px #cccccc;
+}
+
+figure { margin: 0; }
+
+figcaption {
+    font-size: 13px;
+    color: #65718a;
+}

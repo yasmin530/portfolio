@@ -1,0 +1,46 @@
+.lead {
+    font-size: 19px;
+    color: #65718a;
+}
+
+.hero {
+    background-color: #f0eee9;
+    padding: 40px 6%;
+    overflow: hidden;
+}
+
+.portrait {
+    float: left;
+    width: 250px;
+    margin-right: 35px;
+    margin-bottom: 15px;
+}
+
+.portrait img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 8px 8px 0px #e4d9d0;
+}
+
+.reseaux { margin-top: 25px; }
+
+.reseaux a {
+    border: 1px solid #1d2940;
+    border-radius: 20px;
+    padding: 4px 14px;
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+.reseaux a:hover {
+    background-color: #1d2940;
+    color: white;
+}
+
+@media only screen and (max-width: 600px) {
+    .portrait {
+        float: none;
+        width: 200px;
+        margin-right: 0;
+    }
+}

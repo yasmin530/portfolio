@@ -1,0 +1,112 @@
+body {
+    margin: 0;
+    background-color: #fbfaf8;
+    color: #1d2940;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+h1 { font-size: 36px; }
+h2 { font-size: 23px; }
+h3 { font-size: 19px; }
+
+a {
+    color: #1d2940;
+    text-decoration: none;
+}
+
+header {
+    background-color: white;
+    border-bottom: 1px solid #e7e2dc;
+    text-align: center;
+    padding: 15px;
+    
+}
+
+.brand {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.brand span,
+h1 span {
+    color: #ae7657;
+}
+
+nav { margin-top: 8px; }
+
+nav a {
+    font-size: 14px;
+    color: #58647a;
+    margin: 0 7px;
+}
+
+nav a:hover,
+nav a.actif {
+    color: #ae7657;
+    text-decoration: underline;
+}
+
+.section {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.eyebrow {
+    font-size: 12px;
+    color: #ae7657;
+    font-weight: bold;
+}
+
+.note {
+    font-size: 14px;
+    color: #65718a;
+}
+
+.item,
+.card {
+    background-color: white;
+    border: 1px solid #b59670;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 15px 0;
+}
+
+.item p,
+.card p { color: #65718a; }
+
+.btn {
+    background-color: #1d2940;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 5px;
+    border: 0;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn:hover { background-color: #ae7657; }
+
+label {
+    display: block;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+footer {
+    background-color: #202c40;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media only screen and (max-width: 600px) {
+    h1 { font-size: 28px; }
+
+    nav a {
+        display: block;
+        margin: 4px 0;
+    }
+}
